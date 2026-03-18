@@ -1,0 +1,359 @@
+/* ── Root & Variables ── */
+:root {
+  --ld-primary: #1a375a; /* 로고 남색 */
+  --ld-secondary: #7fb3d5; /* 로고 하늘색 */
+  --ld-accent: #f6ad55; /* 별점 및 강조 */
+  --ld-bg: #f4f7fa;
+  --ld-white: #ffffff;
+  --ld-text-main: #2d3748;
+  --ld-text-sub: #4a5568;
+  --ld-border: #e2e8f0;
+}
+
+.ld-root {
+  background-color: var(--ld-bg);
+  min-height: 100vh;
+  padding-bottom: 80px;
+  font-family: "Pretendard", sans-serif;
+}
+
+.ld-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* ── 1. HEADER PROFILE CARD ── */
+.ld-header-card {
+  position: relative;
+  background-color: var(--ld-primary);
+  border-radius: 24px;
+  padding: 50px;
+  color: var(--ld-white);
+  overflow: hidden;
+  margin-bottom: 30px;
+  box-shadow: 0 15px 35px rgba(26, 55, 90, 0.2);
+}
+
+.ld-header-glow {
+  position: absolute;
+  top: -50%;
+  right: -10%;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(
+    circle,
+    rgba(127, 179, 213, 0.2) 0%,
+    transparent 70%
+  );
+  pointer-events: none;
+}
+
+.ld-profile-flex {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.ld-img-wrapper {
+  width: 180px;
+  height: 220px;
+  border-radius: 16px;
+  overflow: hidden;
+  background-color: var(--ld-white);
+  border: 4px solid rgba(255, 255, 255, 0.1);
+  flex-shrink: 0;
+}
+
+.ld-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ld-img-wrapper img.is-default {
+  padding: 20px;
+  object-fit: contain;
+}
+
+.ld-badge-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.ld-badge {
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.ld-badge--gold {
+  background-color: var(--ld-secondary);
+  color: var(--ld-white);
+}
+
+.ld-badge--outline {
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.ld-name {
+  font-size: 38px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.ld-name-suffix {
+  font-size: 20px;
+  font-weight: 500;
+  opacity: 0.8;
+}
+
+.ld-office {
+  font-size: 18px;
+  color: var(--ld-secondary);
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.ld-rating-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ld-score {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--ld-accent);
+}
+
+.ld-rev-count {
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+.ld-intro-quote {
+  position: relative;
+  padding: 20px 40px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  text-align: center;
+}
+
+.quote-mark {
+  font-size: 40px;
+  color: var(--ld-secondary);
+  font-family: serif;
+  opacity: 0.5;
+  line-height: 0;
+  vertical-align: middle;
+}
+
+.ld-intro-quote p {
+  display: inline-block;
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0 10px;
+  font-style: italic;
+}
+
+/* ── 2. CONTENT GRID ── */
+.ld-grid {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 30px;
+}
+
+.ld-card {
+  background: var(--ld-white);
+  border-radius: 20px;
+  padding: 35px;
+  border: 1px solid var(--ld-border);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+  margin-bottom: 25px;
+}
+
+.ld-card-eyebrow {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--ld-secondary);
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.ld-card-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--ld-primary);
+  margin-bottom: 25px;
+}
+
+/* 경력 사항 스타일 */
+.ld-career-item {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.ld-career-dot {
+  width: 8px;
+  height: 8px;
+  background-color: var(--ld-secondary);
+  border-radius: 50%;
+  margin-top: 8px;
+  flex-shrink: 0;
+}
+
+.ld-career-item p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--ld-text-main);
+}
+
+/* ── SIDEBAR ── */
+.ld-sticky-sidebar {
+  position: sticky;
+  top: 40px;
+}
+
+.ld-contact-card {
+  background-color: var(--ld-white);
+  border-top: 6px solid var(--ld-secondary);
+}
+
+.ld-contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.ld-contact-item dt {
+  font-size: 13px;
+  color: var(--ld-text-sub);
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+
+.ld-contact-item dd {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ld-primary);
+}
+
+.ld-fee-box {
+  background-color: var(--ld-bg);
+  padding: 20px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.ld-fee-label {
+  font-size: 14px;
+  color: var(--ld-text-sub);
+}
+
+.ld-fee-value {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--ld-primary);
+}
+
+/* 액션 버튼 */
+.ld-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ld-btn-chat {
+  background-color: var(--ld-white);
+  color: var(--ld-primary);
+  border: 1px solid var(--ld-primary);
+  padding: 16px;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.ld-btn-chat:hover {
+  background-color: #f0f4f8;
+}
+
+.ld-btn-reserve {
+  background-color: var(--ld-primary);
+  color: var(--ld-white);
+  border: none;
+  padding: 16px;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 4px 15px rgba(26, 55, 90, 0.2);
+}
+
+.ld-btn-reserve:hover {
+  background-color: #2c5282;
+  transform: translateY(-2px);
+}
+
+/* ── STATUS SCREENS ── */
+.ld-status-screen {
+  height: 60vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.ld-spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid var(--ld-border);
+  border-top-color: var(--ld-secondary);
+  border-radius: 50%;
+  animation: ld-spin 1s infinite linear;
+}
+
+@keyframes ld-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.ld-bottom-action {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.ld-list-back-center {
+  background: none;
+  border: none;
+  color: var(--ld-text-sub);
+  font-weight: 600;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .ld-grid {
+    grid-template-columns: 1fr;
+  }
+  .ld-profile-flex {
+    flex-direction: column;
+    text-align: center;
+  }
+  .ld-sticky-sidebar {
+    position: static;
+  }
+}
